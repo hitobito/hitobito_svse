@@ -5,6 +5,8 @@
 #  or later. See the COPYING file at the top-level directory or at
 #  https://github.com/hitobito/hitobito_svse.
 
+require "open3"
+
 class DataExtraction
   include FileUtils
 
@@ -42,7 +44,10 @@ class DataExtraction
       raise "No Query set, please use #{self.class.name}#query(table, fields, joins) to set one"
     end
 
-    `psql -h #{ENV["PGHOSTNAME"]} -U #{ENV["PGUSERNAME"]} -c \"#{@query}\" #{database}`
+    stdout, _status = Open3.capture2(
+      "psql", "-h", ENV["PGHOSTNAME"].to_s, "-U", ENV["PGUSERNAME"].to_s, "-c", @query, database
+    )
+    stdout
   end
 
   def write_file(data)
