@@ -6,3 +6,7 @@ file_filter = config/locales/models.svse.<lang>.yml
 source_file = config/locales/models.svse.de.yml
 source_lang = de
 
+[o:hitobito:p:hitobito_svse:r:8f3f658fb2f19c9b037ed4a77b3ae220]
+file_filter = config/locales/views.svse.<lang>.yml
+source_file = config/locales/views.svse.de.yml
+source_lang = de
