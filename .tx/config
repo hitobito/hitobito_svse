@@ -1,7 +1,7 @@
 [main]
 host = https://www.transifex.com
 
-[o:hitobito:p:hitobito_svse:r:models-svse]
+[o:hitobito:p:hitobito_svse:r:9923f9d27908e958868e66c2cf90ea2d]
 file_filter = config/locales/models.svse.<lang>.yml
 source_file = config/locales/models.svse.de.yml
 source_lang = de
