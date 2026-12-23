@@ -16,7 +16,7 @@ fr:
 
       group/geschaeftsleitung:
         one: Comité directeur
-        other: Comité directeur
+        other: Geschäftsleitung
         description: Comité directeur
 
       group/sektion:
@@ -60,22 +60,22 @@ fr:
 
       group/ehemalige:
         one: Anciens membres
-        other: Anciens membres
+        other: Ehemalige
         description: Anciens membres
 
       group/funktionaere:
         one: Anciens membres
-        other: Anciens membres
+        other: Funktionäre
         description: Fonctionnaires
 
       group/passivmitglieder:
         one: Membres passifs
-        other: Membres passifs
+        other: Passivmitglieder
         description: Membres passifs
 
       group/vorstand:
         one: Comité directeur
-        other: Comité directeur
+        other: Vorstand
         description: Comité directeur
 
       ### ROLES
