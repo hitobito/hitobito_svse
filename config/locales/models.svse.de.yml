@@ -16,6 +16,7 @@ de:
 
       group/geschaeftsleitung:
         one: Geschäftsleitung
+        other: Geschäftsleitung
         description: Geschäftsleitung
 
       group/sektion:
@@ -52,18 +53,22 @@ de:
 
       group/ehemalige:
         one: Ehemalige
+        other: Ehemalige
         description: Ehemalige
 
       group/funktionaere:
         one: Funktionäre
+        other: Funktionäre
         description: Funktionäre
 
       group/passivmitglieder:
         one: Passivmitglieder
+        other: Passivmitglieder
         description: Passivmitglieder
 
       group/vorstand:
         one: Vorstand
+        other: Vorstand
         description: Vorstand
 
       ### ROLES
